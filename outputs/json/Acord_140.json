@@ -1,0 +1,207 @@
+{
+  "applicant_insured": {
+    "name": "JOHN DOE",
+    "address": "26 Federal Plaza, NY, New York, 10001, United States",
+    "date_of_birth": null,
+    "ssn": null,
+    "phone": "123456789",
+    "fax": "382738728"
+  },
+  "agent_agency": {
+    "name": null,
+    "agency_id": "1873272632",
+    "sub_code": "3487384",
+    "contact": null
+  },
+  "policy_details": {
+    "carrier": null,
+    "company_code": "HGY1234",
+    "policy_number": null,
+    "coverage_type": null,
+    "effective_date": "2025-02-04",
+    "expiration_date": "2026-01-04",
+    "billing_type": "AGENCY BILL",
+    "payment_plan": "INSTALLMENT"
+  },
+  "premises": [
+    {
+      "premises_number": "01",
+      "street_address": "26 Federal Plaza, NY, New York, 10001, United States",
+      "building_number": "01",
+      "building_description": "OFFICE",
+      "subject_of_insurance": [
+        {
+          "type": "BUILDING",
+          "amount": 10000,
+          "coinsurance_percent": 10,
+          "valuation": 100000,
+          "causes_of_loss": "FIRE",
+          "inflation": 10,
+          "deductible": 200,
+          "forms_and_conditions": "0"
+        },
+        {
+          "type": "GARAGE",
+          "amount": 2000,
+          "coinsurance_percent": 5,
+          "valuation": 20000,
+          "causes_of_loss": "EARTHQUAKE",
+          "inflation": 5,
+          "deductible": 100,
+          "forms_and_conditions": "0"
+        }
+      ],
+      "additional_coverages": [
+        {
+          "type": "SPOILAGE COVERAGE",
+          "description": "GARDEN",
+          "limit": 2222,
+          "deductible": null,
+          "refrigeration_maintenance_agreement": null,
+          "options": null
+        }
+      ],
+      "construction_type": null,
+      "distance_to_hydrant": null,
+      "fire_station": null,
+      "fire_district_code_number": null,
+      "protection_class": null,
+      "number_of_stories": null,
+      "number_of_basements": null,
+      "year_built": null,
+      "total_area": null,
+      "building_code": null,
+      "tax_code": null,
+      "roof_type": "FLAT/LOW PITCH ROOF",
+      "other_occupancies": null,
+      "building_improvements": {
+        "wiring_year": null,
+        "plumbing_year": null,
+        "roofing_year": null,
+        "heating_year": null,
+        "wind_class": null,
+        "heating_boiler_on_premises": true,
+        "other": [
+          "RESISTIVE",
+          "RESISTIVE"
+        ],
+        "insurance_placed_elsewhere": true
+      },
+      "exposures": {
+        "right": {
+          "exposure": "YES",
+          "distance": "10"
+        },
+        "left": {
+          "exposure": "NO",
+          "distance": null
+        },
+        "front": {
+          "exposure": "NO",
+          "distance": null
+        },
+        "rear": {
+          "exposure": "YES",
+          "distance": null
+        }
+      },
+      "burglar_alarm": {
+        "type": "DIGITAL",
+        "certificate_number": "132434",
+        "expiration_date": "2026-03-10",
+        "central_station": "WITH KEYS",
+        "installed_and_serviced_by": "ABC SECURITY AGENCY",
+        "extent": "2",
+        "guards_watchmen": null,
+        "clock_house": null
+      },
+      "fire_protection": {
+        "sprinklers_percent": 90,
+        "fire_alarm_manufacturer": "XYZ COMPANY",
+        "central_station": "LOCAL GONG"
+      },
+      "additional_interests": [
+        {
+          "name": "JEREMY DOE",
+          "address": "6 Federal Plaza, NY, New York, 10001, United States",
+          "reference_number": "1234567Y",
+          "certificate_required": true,
+          "interest_in_item_number": null,
+          "interest": null,
+          "location": "1",
+          "building": "1",
+          "scheduled_item_number": "323232",
+          "other": "NA",
+          "item_description": "NA"
+        }
+      ]
+    },
+    {
+      "premises_number": "02",
+      "street_address": "Test Street Addresss",
+      "building_number": "02",
+      "building_description": "Test Buiding",
+      "subject_of_insurance": [],
+      "additional_coverages": [
+        {
+          "type": "SPOILAGE COVERAGE",
+          "description": null,
+          "limit": 1000000,
+          "deductible": 1000,
+          "refrigeration_maintenance_agreement": true,
+          "options": null
+        }
+      ],
+      "construction_type": null,
+      "distance_to_hydrant": null,
+      "fire_station": null,
+      "fire_district_code_number": null,
+      "protection_class": null,
+      "number_of_stories": null,
+      "number_of_basements": null,
+      "year_built": null,
+      "total_area": null,
+      "building_code": null,
+      "tax_code": null,
+      "roof_type": null,
+      "other_occupancies": null,
+      "building_improvements": {
+        "wiring_year": null,
+        "plumbing_year": null,
+        "roofing_year": null,
+        "heating_year": null,
+        "wind_class": null,
+        "heating_boiler_on_premises": true,
+        "other": [
+          "RESISTIVE",
+          "Bee TIVE"
+        ],
+        "insurance_placed_elsewhere": true
+      },
+      "exposures": {},
+      "burglar_alarm": {
+        "type": null,
+        "certificate_number": null,
+        "expiration_date": null,
+        "central_station": "WITH KEYS",
+        "installed_and_serviced_by": null,
+        "extent": null,
+        "guards_watchmen": null,
+        "clock_house": "CLOCK HOU"
+      },
+      "fire_protection": {
+        "sprinklers_percent": null,
+        "fire_alarm_manufacturer": null,
+        "central_station": "LOCAL GONG"
+      },
+      "additional_interests": []
+    }
+  ],
+  "loss_claim_history": null,
+  "signatures": {
+    "applicant_signature": null,
+    "agent_signature": null,
+    "certification_date": null
+  },
+  "remarks": "ANY PERSON WHO KNOWINGLY AND WITH INTENT TO DEFRAUD ANY INSURANCE COMPANY OR ANOTHER PERSON FILES AN APPLICATION FOR INSURANCE OR STATEMENT OF CLAIM CONTAINING ANY MATERIALLY FALSE INFORMATION, OR CONCEALS FOR THE PURPOSE OF MISLEADING INFORMATION CONCERNING ANY FACT MATERIAL THERETO, COMMITS A FRAUDULENT INSURANCE ACT, WHICH IS A CRIME AND SUBJECTS THE PERSON TO CRIMINAL AND [NY: SUBSTANTIAL] CIVIL PENALTIES. (Not applicable in CO, HI, MA, NE, OH, OK, OR or VT; in DC, LA, ME, TN and VA, insurance benefits may also be denied)"
+}

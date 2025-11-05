@@ -1,0 +1,181 @@
+{
+  "applicant": {
+    "name": "Apple Andy",
+    "mailing_address": null,
+    "email": "apple.andy@mail.com",
+    "date_of_birth": null,
+    "ssn": null,
+    "yrs_in_business": "02",
+    "sic": "1234",
+    "business_type": "CORPORATION",
+    "other_business_type": null,
+    "federal_employer_id_number": "1002771081",
+    "ncci_id_number": "6954",
+    "other_rating_bureau_id": "9843",
+    "agency_customer_id": null,
+    "locations": [
+      {
+        "address": "13th Street, New York"
+      },
+      {
+        "address": "127th Street, New Jersey"
+      }
+    ]
+  },
+  "agent_agency": {
+    "producer": "Exavalu Bill John",
+    "phone": "6206449123",
+    "company_underwriter": null
+  },
+  "policy": {
+    "carrier": null,
+    "policy_number": null,
+    "coverage_type": "Workers Compensation",
+    "proposed_effective_date": "02-02-2025",
+    "proposed_expiration_date": "02-02-2026",
+    "normal_anniversary_rating_date": null,
+    "participating": "NON-PARTICIPATING",
+    "retro_plan": null,
+    "billing_plan": "AGENCY BILL",
+    "payment_plan": "ANNUAL",
+    "audit": "AT EXPIRATION",
+    "assigned_risk": null,
+    "limits": {
+      "each_accident": "1000",
+      "disease_policy_limit": "20000",
+      "disease_each_employee": "100,000"
+    },
+    "deductibles": null,
+    "other_coverages": null,
+    "dividend_plan_safety_group": null,
+    "additional_company_information": null
+  },
+  "rating_information": {
+    "employees": [
+      {
+        "class_code": "C-1234",
+        "full_time": true,
+        "part_time": null,
+        "estimated_annual_remuneration": "100,000",
+        "estimated_annual_premium": null
+      },
+      {
+        "class_code": "C-8546",
+        "full_time": null,
+        "part_time": null,
+        "estimated_annual_remuneration": "200,000",
+        "estimated_annual_premium": null
+      }
+    ],
+    "additional_coverages_endorsements": null,
+    "factor": null,
+    "factored_premium": null,
+    "total": null,
+    "increased_limits": null,
+    "deductible": null,
+    "experience_modification": null,
+    "loss_constant": null,
+    "assigned_risk_surcharge": null,
+    "arap": null,
+    "premium_discount": null,
+    "expense_constant": null,
+    "minimum_premium": null,
+    "deposit_premium": null,
+    "total_est_annual_premium": null
+  },
+  "individuals_included_excluded": [
+    {
+      "name": "John",
+      "date_of_birth": "01-03-93",
+      "owner_ship_percent": "60",
+      "inc_exc": "INC",
+      "class_code": "C1234",
+      "remuneration": null,
+      "title_relationship": "NA",
+      "duties": "Supervision"
+    },
+    {
+      "name": "Andy",
+      "date_of_birth": "02-04-78",
+      "owner_ship_percent": "40",
+      "inc_exc": "INC",
+      "class_code": "C2425",
+      "remuneration": null,
+      "title_relationship": "NA",
+      "duties": "Construction /inc"
+    }
+  ],
+  "prior_carrier_information_loss_history": [
+    {
+      "year": "2000",
+      "carrier": "co: 12345",
+      "policy_number": "8907",
+      "annual_premium": "1000",
+      "amount_paid": "1000",
+      "claims_reserve": null
+    },
+    {
+      "year": "2001",
+      "carrier": "co: 13234",
+      "policy_number": "29423",
+      "annual_premium": "3000",
+      "amount_paid": null,
+      "claims_reserve": null
+    },
+    {
+      "year": null,
+      "carrier": "co: 12414",
+      "policy_number": "7978",
+      "annual_premium": "500",
+      "amount_paid": null,
+      "claims_reserve": null
+    },
+    {
+      "year": null,
+      "carrier": "co: 32434",
+      "policy_number": "0635",
+      "annual_premium": "100",
+      "amount_paid": null,
+      "claims_reserve": null
+    }
+  ],
+  "loss_run_attached": true,
+  "nature_of_business_description_of_operations": null,
+  "general_information": {
+    "aircraft_watercraft": null,
+    "hazardous_materials": null,
+    "physicals_required": null,
+    "other_insurance_with_insurer": null,
+    "prior_coverage_declined_cancelled_nonrenewed": null,
+    "employee_health_plans_provided": null,
+    "work_performed_underground_or_above_15_feet": null,
+    "work_performed_on_barges_vessels_docks_bridge_over_water": null,
+    "labor_interchange_with_other_business": null,
+    "engaged_in_other_type_of_business": null,
+    "lease_employees_to_or_from_other_employers": null,
+    "sub_contractors_used": null,
+    "employees_work_at_home": null,
+    "work_sublet_without_certificates_of_ins": null,
+    "tax_liens_or_bankruptcy_last_5_years": null,
+    "written_safety_program": null,
+    "group_transportation_provided": null,
+    "employees_under_16_or_over_60": null,
+    "seasonal_employees": null,
+    "volunteer_or_donated_labor": null,
+    "employees_with_physical_handicaps": null,
+    "employees_travel_out_of_state": null,
+    "athletic_teams_sponsored": null
+  },
+  "contact_information": {
+    "inspection_name": null,
+    "inspection_phone": "1234-5678",
+    "accounting_record_name": null,
+    "accounting_record_phone": "7788-2324",
+    "claims_info_name": null,
+    "claims_info_phone": "9899-4246"
+  },
+  "remarks": "Good Remark",
+  "applicant_signature": null,
+  "producer_signature": null,
+  "certification_date": null
+}

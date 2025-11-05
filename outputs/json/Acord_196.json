@@ -1,0 +1,134 @@
+{
+  "applicant": {
+    "name": "Dr. Dan King",
+    "date_of_birth": "07/01/1985",
+    "ssn": "678765",
+    "dea_number": null,
+    "us_citizen": true,
+    "contact": "Dan King",
+    "email": "dan@gmail.com",
+    "primary_business_address": "713 Sonesta Ct, TX 78550",
+    "mailing_address": "713 Sonesta Ct, TX 78550",
+    "phone": "6578765432",
+    "education": [
+      {
+        "institution": "abc institution",
+        "dates_of_attendance": {
+          "from": "07/06/1989",
+          "to": "09/09/1998"
+        },
+        "graduated": true,
+        "degree_received": "Masters of Medicine",
+        "graduation_date": "09/09/1998"
+      },
+      {
+        "institution": "xyz institution",
+        "dates_of_attendance": {
+          "from": "02/07/1998",
+          "to": "09/04/2004"
+        },
+        "graduated": true,
+        "degree_received": null,
+        "graduation_date": "09/04/2004"
+      }
+    ],
+    "certifications": [
+      {
+        "type": "Masters of Medicine",
+        "date_received": "09/09/1998"
+      }
+    ],
+    "licenses": [
+      {
+        "state": null,
+        "license_number": "7856789765"
+      },
+      {
+        "state": null,
+        "license_number": "7845675433"
+      }
+    ],
+    "continuing_education": [],
+    "license_suspended_or_restricted": false,
+    "license_suspension_explanation": null,
+    "current_practice_description": "The doctor provides wrong medicine to the patient.",
+    "associations_memberships": [
+      "Health Welfare Society"
+    ],
+    "present_employees_and_positions": null
+  },
+  "agent_agency": {
+    "agency_name": "ABC Insurance Agency",
+    "agency_address": "713 Sonesta Ct, TX 78550",
+    "agency_state_license_number": "7865445675",
+    "contact": "Dan King",
+    "phone": "6578765432",
+    "fax": null,
+    "email": "dan@gmail.com",
+    "code": null,
+    "subcode": null,
+    "customer_id": "769"
+  },
+  "policy": {
+    "carrier": "PQR Insurance Company",
+    "naic_code": "8767",
+    "coverage_type": "Claims Made",
+    "profession": "Physician",
+    "practice": "Cardiology",
+    "secondary": null,
+    "limits": {
+      "aggregate": 700000,
+      "each_occurrence": 500000,
+      "other": null
+    },
+    "proposed_effective_date": "09/04/2024",
+    "proposed_expiration_date": "09/04/2025",
+    "proposed_retroactive_date": null,
+    "other_professions": [],
+    "policy_number": null
+  },
+  "loss_history": [
+    {
+      "date_of_occurrence": "09/05/2020",
+      "type_description": "USG Machine",
+      "date_of_claim": "09/02/2002",
+      "amount_paid": 20000,
+      "amount_reserved": 48000,
+      "status": "closed"
+    }
+  ],
+  "prior_carrier_information": [
+    {
+      "carrier": "xyz insurance company",
+      "policy_number": "7687564539",
+      "policy_type": "Claims Made",
+      "retro_date": "05/04/2020",
+      "effective_date": "05/04/2020",
+      "expiration_date": "06/04/2022",
+      "limits": {
+        "general_aggregate": 60000,
+        "each_occurrence": 20000
+      }
+    }
+  ],
+  "general_information": {
+    "insured_by_mutual_assurance": true,
+    "mutual_assurance_policy_number": "8797678987",
+    "previous_employer_name": "ABC Insurance Company",
+    "separate_policy_for_professional_liability": null,
+    "diagnosed_with_addiction_or_illness": null,
+    "fee_or_professional_complaints": null,
+    "charged_or_convicted_criminal_offense": true,
+    "criminal_offense_explanation": "Had an accident with another vehicle.",
+    "professional_liability_insurance_cancelled": null,
+    "subsidiary_of_another_entity": null,
+    "remarks": null
+  },
+  "signatures": {
+    "producer_signature": null,
+    "producer_name": "ABC Insurance Company",
+    "applicant_signature": "Dr",
+    "signature_date": "23/08/2024",
+    "national_producer_number": "7865459876"
+  }
+}

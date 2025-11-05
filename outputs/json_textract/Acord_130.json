@@ -1,0 +1,197 @@
+{
+  "applicant": {
+    "name": "Apple Andy",
+    "mailing_address": "apple.andy@mail.com",
+    "street_addresses": [
+      "13th Street, New York",
+      "127th Street, New Jersey"
+    ],
+    "city": null,
+    "county": null,
+    "state": null,
+    "zip_code": null,
+    "date_of_birth": null,
+    "ssn": null,
+    "federal_employer_id_number": "6954",
+    "ncci_id_number": "1002771081",
+    "agency_customer_id": null,
+    "sic": "1234",
+    "years_in_business": "02",
+    "type": [
+      "individual",
+      "corporation"
+    ],
+    "subchapter_s_corp": false,
+    "partnership": false,
+    "other": null,
+    "contact_phone": null,
+    "email": "apple.andy@mail.com"
+  },
+  "agent_agency": {
+    "producer": "6206449123",
+    "agency": null,
+    "phone": "6206449123",
+    "underwriter": "Bill John",
+    "sub_code": null,
+    "credit_bureau_name": "Los Angeles",
+    "id_number": "9843"
+  },
+  "policy": {
+    "company": "Exavalu",
+    "policy_number": null,
+    "coverage_type": "Workers Compensation",
+    "proposed_effective_date": "02-02-2025",
+    "proposed_expiration_date": "02-02-2026",
+    "normal_anniversary_rating_date": "02-01-2025",
+    "status_of_submission": "Quote",
+    "billing_plan": "Agency Bill",
+    "payment_plan": [
+      "Annual",
+      "Semi-Annual",
+      "Quarterly",
+      "Monthly"
+    ],
+    "audit": null,
+    "bound_date": null,
+    "assigned_risk": null,
+    "dividend_plan_safety_group": null,
+    "managed_care_option": null,
+    "foreign_coverage": null,
+    "part_workers_compensation_states": [
+      "Texas",
+      "Ohio"
+    ],
+    "limits": {
+      "each_accident": 1000,
+      "disease_policy_limit": 20000,
+      "disease_each_employee": 100000
+    },
+    "deductible": null,
+    "premium_discount": null,
+    "expense_constant": null,
+    "assigned_risk_surcharge": null,
+    "total_est_annual_premium": null,
+    "minimum_premium": null,
+    "deposit_premium": null,
+    "increased_limits": null,
+    "loss_constant": null,
+    "arap": null,
+    "experience_modification": null
+  },
+  "locations": [
+    {
+      "number": 1,
+      "address": "13th Street, New York",
+      "state": "Texas",
+      "class_code": "C-1234",
+      "full_time": true,
+      "part_time": true,
+      "estimated_annual_remuneration": 100000
+    },
+    {
+      "number": 2,
+      "address": "127th Street, New Jersey",
+      "state": "Ohio",
+      "class_code": "C-8546",
+      "full_time": true,
+      "part_time": true,
+      "estimated_annual_remuneration": 200000
+    }
+  ],
+  "individuals_included_excluded": [
+    {
+      "name": "John",
+      "date_of_birth": "01-03-93",
+      "relationship": "NA",
+      "ownership_percent": 60,
+      "duties": "Supervision",
+      "included_excluded": "INC",
+      "class_code": "C1234",
+      "remuneration": null
+    },
+    {
+      "name": "Andy",
+      "date_of_birth": "02-04-78",
+      "relationship": "NA",
+      "ownership_percent": 40,
+      "duties": "Construction",
+      "included_excluded": "inc",
+      "class_code": "C2425",
+      "remuneration": null
+    }
+  ],
+  "loss_claim_history": [
+    {
+      "year": 2000,
+      "carrier": "12345",
+      "policy_number": "8907",
+      "annual_premium": 1000,
+      "mod": "na",
+      "number_of_claims": 1,
+      "amount_paid": 1000,
+      "reserve": "NA"
+    },
+    {
+      "year": 2001,
+      "carrier": "13234",
+      "policy_number": "23423",
+      "annual_premium": 3000,
+      "mod": "NA",
+      "number_of_claims": 0,
+      "amount_paid": null,
+      "reserve": null
+    },
+    {
+      "year": 2010,
+      "carrier": "12414",
+      "policy_number": "7978",
+      "annual_premium": 500,
+      "mod": "NA",
+      "number_of_claims": 0,
+      "amount_paid": null,
+      "reserve": null
+    },
+    {
+      "year": 2005,
+      "carrier": "32434",
+      "policy_number": "5635",
+      "annual_premium": 100,
+      "mod": "NA",
+      "number_of_claims": 0,
+      "amount_paid": null,
+      "reserve": null
+    }
+  ],
+  "general_information": {
+    "written_safety_program_in_operation": null,
+    "employee_health_plans_provided": null,
+    "employees_with_physical_handicaps": null,
+    "employees_travel_out_of_state": null,
+    "other_insurance_with_this_insurer": null,
+    "lease_employees_to_or_from_other_employers": null,
+    "physicals_required_after_offers_of_employment": null,
+    "tax_liens_or_bankruptcy_last_5_years": null,
+    "group_transportation_provided": null,
+    "sub_contractors_used": null,
+    "work_sublet_without_certificates_of_ins": null,
+    "seasonal_employees": null,
+    "volunteer_or_donated_labor": null,
+    "labor_interchange_with_other_business": null,
+    "athletic_teams_sponsored": null,
+    "applicant_own_operate_lease_aircraft_watercraft": null,
+    "prior_coverage_declined_cancelled_non_renewed": null,
+    "employees_under_16_or_over_60": null,
+    "work_performed_underground_or_above_15_feet": null,
+    "work_performed_on_barges_vessels_docks_bridge_over_water": null,
+    "engaged_in_other_type_of_business": null,
+    "storing_treating_disposing_hazardous_material": null,
+    "employees_predominantly_work_at_home": "1"
+  },
+  "nature_of_business": "MANUFACTURING- RAW MATERIALS, PROCESSES, PRODUCT, EQUIPMENT. CONTRACTOR-- TYPE OF WORK, SUB-CONTRACTS. MERCANTILE-MERCHANDISE, CUSTOMERS, DELIVERIES. SERVICE-TYPE, LOCATION. FARM-ACREAGE, ANIMALS, MACHINERY, SUB-CONTRACTS.",
+  "remarks": "Good Remark",
+  "signatures": {
+    "applicant_signature": true,
+    "producer_signature": true,
+    "certification_date": "02-01-2025"
+  }
+}
